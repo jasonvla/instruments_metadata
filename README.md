@@ -1,4 +1,4 @@
-Next group meeting: 30-11-2026.
+Next group meeting: 14-12-2026
 
 
 image captions are within @class <img> 
