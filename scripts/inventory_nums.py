@@ -2,8 +2,6 @@ import requests
 from bs4 import BeautifulSoup
 from urllib.parse import urljoin, urlparse
 import csv
-import re
-import pandas as pd
 
 # src for inventory_numbers.csv
 
