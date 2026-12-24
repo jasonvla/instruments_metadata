@@ -28,8 +28,8 @@ jobs:
 
       - name: Copy and commit CSV
         run: |
-          mkdir -p main/_data
-          cp data/extracted_10_examples_de.csv gh-pages/_data/instruments.csv
+          mkdir -p gh-pages/_data
+          cp main/data/extracted_10_examples_de.csv gh-pages/_data/instruments.csv
           cd gh-pages
           git config user.name "github-actions"
           git config user.email "github-actions@users.noreply.github.com"
