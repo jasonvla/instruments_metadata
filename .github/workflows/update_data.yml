@@ -1,5 +1,6 @@
 name: Copy instrument data to gh-pages branch
 # copies the instrument data to the pages branch when it is updated on main
+# TODO: update to correct file name in main once it exists
 on:
   push:
     branches:
