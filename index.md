@@ -5,7 +5,8 @@ title: "Home"
 # Studiensammlung Musikinstrumente & Medien
 Willkommen in der Datenbank der Studiensammlung Musikinstrumente & Medien der JMU Würzburg. 
 
-<table>
+<div class="table>
+  <table>
   <thead>
     <tr>
       <!-- Take column names from first entry -->
@@ -24,3 +25,4 @@ Willkommen in der Datenbank der Studiensammlung Musikinstrumente & Medien der JM
     {% endfor %}
   </tbody>
 </table>
+</div>
