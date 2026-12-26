@@ -5,7 +5,7 @@ title: "Home"
 # Studiensammlung Musikinstrumente & Medien
 Willkommen in der Datenbank der Studiensammlung Musikinstrumente & Medien der JMU Würzburg. 
 
-<div class="table>
+<div class="table">
   <table>
   <thead>
     <tr>
