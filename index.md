@@ -2,6 +2,14 @@
 layout: default
 title: "Home"
 ---
+<!-- 
+TODO: Add search function
+TODO: Add instrument pages and links
+TODO: Add filter function
+TODO: Don't show all of the categories 
+TODO: Make category titles smaller
+See also doc for more features
+-->
 # Studiensammlung Musikinstrumente & Medien
 Willkommen in der Datenbank der Studiensammlung Musikinstrumente & Medien der JMU Würzburg. 
 
