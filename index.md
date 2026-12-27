@@ -4,7 +4,7 @@ title: "Home"
 ---
 <!-- 
 TODO: Add search function
-TODO: Add instrument pages and links
+TODO: Add instrument pages and links (probably only works once we have all the instruments)
 TODO: Add filter function
 TODO: Make category titles smaller
 TODO: decide categories to show
