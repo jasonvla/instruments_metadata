@@ -14,7 +14,7 @@ See also doc for more features
 Willkommen in der Datenbank der Studiensammlung Musikinstrumente & Medien der JMU Würzburg. 
 
 <div class="table">
-  {% assign categories="object title,object type,material,century,geographical information - region" | split: "," %}
+  {% assign categories="object title,object type,material,century,geographical information - country" | split: "," %}
   
   <table>
   <thead>
