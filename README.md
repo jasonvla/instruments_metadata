@@ -1,1 +1,1 @@
-Place for the website
+Website structure for the "Instrumentensammlung" project.
